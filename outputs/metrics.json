@@ -1,0 +1,724 @@
+{
+  "original": {
+    "shape": [
+      48,
+      48
+    ],
+    "mean": 127.5,
+    "std": 127.5,
+    "mean_shift": 0.0
+  },
+  "direct": {
+    "shape": [
+      24,
+      24
+    ],
+    "mean": 0.0,
+    "std": 0.0,
+    "mean_shift": -127.5
+  },
+  "gaussian": {
+    "shape": [
+      24,
+      24
+    ],
+    "mean": 127.5,
+    "std": 0.0,
+    "mean_shift": 0.0
+  },
+  "sampling": [
+    {
+      "origin": [
+        0,
+        0
+      ],
+      "direct": {
+        "shape": [
+          24,
+          24
+        ],
+        "mean": 0.0,
+        "std": 0.0,
+        "mean_shift": -127.5
+      },
+      "gaussian": {
+        "shape": [
+          24,
+          24
+        ],
+        "mean": 127.5,
+        "std": 0.0,
+        "mean_shift": 0.0
+      }
+    },
+    {
+      "origin": [
+        0,
+        1
+      ],
+      "direct": {
+        "shape": [
+          24,
+          24
+        ],
+        "mean": 255.0,
+        "std": 0.0,
+        "mean_shift": 127.5
+      },
+      "gaussian": {
+        "shape": [
+          24,
+          24
+        ],
+        "mean": 127.5,
+        "std": 0.0,
+        "mean_shift": 0.0
+      }
+    },
+    {
+      "origin": [
+        1,
+        0
+      ],
+      "direct": {
+        "shape": [
+          24,
+          24
+        ],
+        "mean": 255.0,
+        "std": 0.0,
+        "mean_shift": 127.5
+      },
+      "gaussian": {
+        "shape": [
+          24,
+          24
+        ],
+        "mean": 127.5,
+        "std": 0.0,
+        "mean_shift": 0.0
+      }
+    },
+    {
+      "origin": [
+        1,
+        1
+      ],
+      "direct": {
+        "shape": [
+          24,
+          24
+        ],
+        "mean": 0.0,
+        "std": 0.0,
+        "mean_shift": -127.5
+      },
+      "gaussian": {
+        "shape": [
+          24,
+          24
+        ],
+        "mean": 127.5,
+        "std": 0.0,
+        "mean_shift": 0.0
+      }
+    }
+  ],
+  "mean_ranges": {
+    "direct": {
+      "min": 0.0,
+      "max": 255.0,
+      "span": 255.0
+    },
+    "gaussian": {
+      "min": 127.5,
+      "max": 127.5,
+      "span": 0.0
+    }
+  },
+  "pyramid_shapes": [
+    [
+      48,
+      48
+    ],
+    [
+      24,
+      24
+    ],
+    [
+      12,
+      12
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "mae": 0.0,
+  "max_abs_error": 0.0,
+  "odd_pyramid": {
+    "pyramid_shapes": [
+      [
+        63,
+        65
+      ],
+      [
+        32,
+        33
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "mae": 4.0394337040455204e-07,
+    "max_abs_error": 7.62939453125e-06
+  },
+  "detail_loss": {
+    "blocks_4x4": {
+      "original": {
+        "shape": [
+          24,
+          88
+        ],
+        "mean": 127.5,
+        "std": 127.5,
+        "min": 0.0,
+        "max": 255.0,
+        "contrast_range": 255.0,
+        "mean_abs_gradient": 58.49325337331334
+      },
+      "direct": {
+        "shape": [
+          12,
+          44
+        ],
+        "mean": 127.5,
+        "std": 127.5,
+        "min": 0.0,
+        "max": 255.0,
+        "contrast_range": 255.0,
+        "mean_abs_gradient": 120.22198731501058
+      },
+      "gaussian": {
+        "shape": [
+          12,
+          44
+        ],
+        "mean": 127.43963068181819,
+        "std": 65.0314942759071,
+        "min": 0.0,
+        "max": 255.0,
+        "contrast_range": 255.0,
+        "mean_abs_gradient": 71.20107990582356
+      },
+      "direct_vs_gaussian": {
+        "mean_abs_diff": 71.220703125,
+        "max_abs_diff": 109.5703125,
+        "gradient_ratio": 0.5922467386873216,
+        "contrast_ratio": 1.0
+      }
+    },
+    "small_text": {
+      "original": {
+        "shape": [
+          24,
+          88
+        ],
+        "mean": 227.36458333333334,
+        "std": 69.64488274546393,
+        "min": 0.0,
+        "max": 255.0,
+        "contrast_range": 255.0,
+        "mean_abs_gradient": 19.3691146850817
+      },
+      "direct": {
+        "shape": [
+          12,
+          44
+        ],
+        "mean": 226.09848484848484,
+        "std": 73.71812201118412,
+        "min": 0.0,
+        "max": 255.0,
+        "contrast_range": 255.0,
+        "mean_abs_gradient": 33.78610096739061
+      },
+      "gaussian": {
+        "shape": [
+          12,
+          44
+        ],
+        "mean": 227.36458333333334,
+        "std": 46.01114011063048,
+        "min": 74.21875,
+        "max": 255.0,
+        "contrast_range": 180.78125,
+        "mean_abs_gradient": 20.305197709954992
+      },
+      "direct_vs_gaussian": {
+        "mean_abs_diff": 20.365944602272727,
+        "max_abs_diff": 159.2265625,
+        "gradient_ratio": 0.6009926309506088,
+        "contrast_ratio": 0.7089460784313726
+      }
+    }
+  },
+  "pyramid_analysis": {
+    "checkerboard_48x48": {
+      "pyramid_shapes": [
+        [
+          48,
+          48
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "laplacian_details": [
+        {
+          "level": 0,
+          "shape": [
+            48,
+            48
+          ],
+          "mean_abs": 127.5,
+          "max_abs": 127.5,
+          "std": 127.5
+        },
+        {
+          "level": 1,
+          "shape": [
+            24,
+            24
+          ],
+          "mean_abs": 0.0,
+          "max_abs": 0.0,
+          "std": 0.0
+        },
+        {
+          "level": 2,
+          "shape": [
+            12,
+            12
+          ],
+          "mean_abs": 0.0,
+          "max_abs": 0.0,
+          "std": 0.0
+        },
+        {
+          "level": 3,
+          "shape": [
+            6,
+            6
+          ],
+          "mean_abs": 0.0,
+          "max_abs": 0.0,
+          "std": 0.0
+        }
+      ],
+      "full_reconstruction": {
+        "mae": 0.0,
+        "max_abs_error": 0.0
+      },
+      "coarse_only_upsampling": {
+        "level_1": {
+          "mae": 127.5,
+          "max_abs_error": 127.5
+        },
+        "level_4": {
+          "mae": 127.5,
+          "max_abs_error": 127.5
+        }
+      }
+    },
+    "odd_multitone_63x65": {
+      "pyramid_shapes": [
+        [
+          63,
+          65
+        ],
+        [
+          32,
+          33
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "laplacian_details": [
+        {
+          "level": 0,
+          "shape": [
+            63,
+            65
+          ],
+          "mean_abs": 37.271701439658365,
+          "max_abs": 164.4523162841797,
+          "std": 50.3907880982739
+        },
+        {
+          "level": 1,
+          "shape": [
+            32,
+            33
+          ],
+          "mean_abs": 5.329253458615505,
+          "max_abs": 21.781539916992188,
+          "std": 6.3019517975435155
+        },
+        {
+          "level": 2,
+          "shape": [
+            16,
+            17
+          ],
+          "mean_abs": 13.348090732798857,
+          "max_abs": 37.584495544433594,
+          "std": 15.58413934705476
+        },
+        {
+          "level": 3,
+          "shape": [
+            8,
+            9
+          ],
+          "mean_abs": 18.718464692433674,
+          "max_abs": 52.55201721191406,
+          "std": 22.81123688822572
+        }
+      ],
+      "full_reconstruction": {
+        "mae": 4.0394337040455204e-07,
+        "max_abs_error": 7.62939453125e-06
+      },
+      "coarse_only_upsampling": {
+        "level_1": {
+          "mae": 37.27170146032713,
+          "max_abs_error": 164.45231342315674
+        },
+        "level_4": {
+          "mae": 52.10794232517517,
+          "max_abs_error": 125.04158020019531
+        }
+      }
+    }
+  },
+  "photo": {
+    "source": "\u00d6zg\u00fcn prosed\u00fcrel mimari/manzara sahnesi (assets/sample_scene.png, 160\u00d7256 gri tonlu, deterministik \u00f6zg\u00fcn \u00fcretim)",
+    "shape": [
+      160,
+      256
+    ],
+    "sampling_2x": {
+      "records": [
+        {
+          "origin": [
+            0,
+            0
+          ],
+          "direct": {
+            "shape": [
+              80,
+              128
+            ],
+            "mean": 125.7017593383789,
+            "std": 62.096378326416016,
+            "mean_shift": -1.5685272216796875
+          },
+          "gaussian": {
+            "shape": [
+              80,
+              128
+            ],
+            "mean": 127.48771667480469,
+            "std": 53.46647644042969,
+            "mean_shift": 0.21743011474609375
+          }
+        },
+        {
+          "origin": [
+            0,
+            1
+          ],
+          "direct": {
+            "shape": [
+              80,
+              128
+            ],
+            "mean": 125.24296569824219,
+            "std": 62.40141296386719,
+            "mean_shift": -2.0273208618164062
+          },
+          "gaussian": {
+            "shape": [
+              80,
+              128
+            ],
+            "mean": 127.45271301269531,
+            "std": 53.465152740478516,
+            "mean_shift": 0.18242645263671875
+          }
+        },
+        {
+          "origin": [
+            1,
+            0
+          ],
+          "direct": {
+            "shape": [
+              80,
+              128
+            ],
+            "mean": 129.2742156982422,
+            "std": 60.989540100097656,
+            "mean_shift": 2.0039291381835938
+          },
+          "gaussian": {
+            "shape": [
+              80,
+              128
+            ],
+            "mean": 126.9586181640625,
+            "std": 53.29353332519531,
+            "mean_shift": -0.31166839599609375
+          }
+        },
+        {
+          "origin": [
+            1,
+            1
+          ],
+          "direct": {
+            "shape": [
+              80,
+              128
+            ],
+            "mean": 128.86221313476562,
+            "std": 60.99131774902344,
+            "mean_shift": 1.5919265747070312
+          },
+          "gaussian": {
+            "shape": [
+              80,
+              128
+            ],
+            "mean": 126.92340087890625,
+            "std": 53.29193115234375,
+            "mean_shift": -0.34688568115234375
+          }
+        }
+      ],
+      "mean_ranges": {
+        "direct": {
+          "min": 125.24296569824219,
+          "max": 129.2742156982422,
+          "span": 4.03125
+        },
+        "gaussian": {
+          "min": 126.92340087890625,
+          "max": 127.48771667480469,
+          "span": 0.5643157958984375
+        }
+      },
+      "original": {
+        "shape": [
+          160,
+          256
+        ],
+        "mean": 127.2702880859375,
+        "std": 61.649576869104806,
+        "min": 0.0,
+        "max": 237.0,
+        "contrast_range": 237.0,
+        "mean_abs_gradient": 21.78818355762116
+      },
+      "direct": {
+        "shape": [
+          80,
+          128
+        ],
+        "mean": 125.7017578125,
+        "std": 62.096375737418,
+        "min": 0.0,
+        "max": 237.0,
+        "contrast_range": 237.0,
+        "mean_abs_gradient": 25.280207113400778
+      },
+      "gaussian": {
+        "shape": [
+          80,
+          128
+        ],
+        "mean": 127.48771667480469,
+        "std": 53.46647834617587,
+        "min": 32.2890625,
+        "max": 237.0,
+        "contrast_range": 204.7109375,
+        "mean_abs_gradient": 5.169025568894133
+      },
+      "direct_vs_gaussian": {
+        "mean_abs_diff": 17.034757232666017,
+        "max_abs_diff": 122.6875,
+        "gradient_ratio": 0.20446927296549267,
+        "contrast_ratio": 0.8637592299578059
+      }
+    },
+    "sampling_4x": {
+      "direct": {
+        "shape": [
+          40,
+          64
+        ],
+        "mean": 122.720703125,
+        "std": 62.65070362837608,
+        "min": 6.0,
+        "max": 237.0,
+        "contrast_range": 231.0,
+        "mean_abs_gradient": 19.849977106227108
+      },
+      "gaussian": {
+        "shape": [
+          40,
+          64
+        ],
+        "mean": 128.05112314224243,
+        "std": 52.6936129842089,
+        "min": 46.849945068359375,
+        "max": 236.62472534179688,
+        "contrast_range": 189.7747802734375,
+        "mean_abs_gradient": 4.735923880826277
+      },
+      "direct_vs_gaussian": {
+        "mean_abs_diff": 19.72686607837677,
+        "max_abs_diff": 132.68287658691406,
+        "gradient_ratio": 0.23858586110613586,
+        "contrast_ratio": 0.8215358453395563
+      }
+    },
+    "texture_crop_2x": {
+      "bounds": [
+        48,
+        112,
+        40,
+        136
+      ],
+      "mean_abs_diff": 45.70776112874349,
+      "max_abs_diff": 122.6875
+    },
+    "pyramid": {
+      "pyramid_shapes": [
+        [
+          160,
+          256
+        ],
+        [
+          80,
+          128
+        ],
+        [
+          40,
+          64
+        ],
+        [
+          20,
+          32
+        ],
+        [
+          10,
+          16
+        ]
+      ],
+      "laplacian_details": [
+        {
+          "level": 0,
+          "shape": [
+            160,
+            256
+          ],
+          "mean_abs": 18.683590134978296,
+          "max_abs": 138.498046875,
+          "std": 30.183452110703573
+        },
+        {
+          "level": 1,
+          "shape": [
+            80,
+            128
+          ],
+          "mean_abs": 4.488188068196178,
+          "max_abs": 41.941184997558594,
+          "std": 7.440447858510982
+        },
+        {
+          "level": 2,
+          "shape": [
+            40,
+            64
+          ],
+          "mean_abs": 4.602109529078007,
+          "max_abs": 31.3409423828125,
+          "std": 6.976369921601312
+        },
+        {
+          "level": 3,
+          "shape": [
+            20,
+            32
+          ],
+          "mean_abs": 6.50018435716629,
+          "max_abs": 32.548919677734375,
+          "std": 8.802967051358536
+        }
+      ],
+      "full_reconstruction": {
+        "mae": 0.0,
+        "max_abs_error": 0.0
+      },
+      "coarse_only_upsampling": {
+        "level_1": {
+          "mae": 18.683590134978296,
+          "max_abs_error": 138.498046875
+        },
+        "level_4": {
+          "mae": 26.065583328902722,
+          "max_abs_error": 134.4831085205078
+        }
+      }
+    }
+  }
+}
