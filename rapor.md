@@ -4,6 +4,10 @@
 ### 1. Yönerge Kaynağı
 Hocanın `PROJECTS_IMAGE_PROCESSING_STUDENTS.docx` dosyası yerel çalışma ortamında ve yakın kullanıcı dizinlerinde bulunamamıştır. Bu rapor ve uygulama, görev yönergesinde verilen Proje 02 özeti esas alınarak hazırlanmıştır: görüntülerin birden çok ölçekte incelenmesi, çözünürlük düşerken ince ayrıntıların ve tekrar eden desenlerin değişimi, ölçeğin sonucu değiştirdiği bir örnek, Gauss/Laplasyen piramitleri, filtresiz/filtreli alt örnekleme karşılaştırması, çalışan demo, deney sonuçları ve kısa rapor. İsteğe bağlı Fourier karşılaştırması bu sürümde yer almamaktadır.
 
+### 1.1 Araştırma Hipotezi
+
+Tek piksellik dama tahtasında 2× alt örnekleme öncesinde 5×5 Gauss filtresi uygulandığında, dört örnekleme başlangıcı için ölçülen ortalama parlaklık değerlerinin aralığı (en büyük − en küçük), filtresiz alt örneklemeye göre daha küçük olacaktır.
+
 ---
 
 ### 2. Yöntem ve Deney Ayarları
