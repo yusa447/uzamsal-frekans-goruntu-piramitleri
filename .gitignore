@@ -6,3 +6,7 @@ audit/
 *.pyc
 *.pyo
 *.tmp
+~$*
+sunum_cikti/
+x_sonuclari/
+deneme_cikti/
