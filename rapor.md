@@ -79,6 +79,20 @@ Görsel kanıt: `outputs/pyramids.png` ve `outputs/photo_comparison.png` (alt b�
 
 **Yorum (kritik ayrım):** Tam rekonstrüksiyonda `MAE`'nin sıfıra (`0.0` veya `4.04e-07`) yakın olması **küçültülmüş Gauss görüntüsünün tek başına bütün ayrıntıları koruduğu anlamına kesinlikle gelmez**. Tam rekonstrüksiyon hatası yalnızca `L_k = G_k - expand(G_{k+1})` tanımındaki cebirsel farkın `float32` hassasiyetle geri eklendiğini doğrular. Ayrıntı katmanları çıkarıldığında hata dramatik biçimde büyür: dama tahtasında `127.50`, `63×65` desende `37.27` (`G1`) ve `52.11` (`G4`), prosedürel sahnede ise `18.68` (`G1`) ve `26.07` (`G4`). Yani küçültme sırasında kaybolan yüksek frekanslı bilgi `G1–G4` içinde değil, işaretli `L0–L3` katmanlarında saklanır.
 
+
+#### 3.4 Alt Örnekleme İşlem Süresi
+
+Aynı gri tonlu (`float32`) girdilerde `processing.py` içindeki `downsample()` fonksiyonu, `(0, 0)` başlangıcıyla iki eksende 2× küçültme için ölçüldü. Her yöntem için 100 ısınma çağrısından sonra, her biri 500 çağrı içeren 21 ölçüm grubu alındı. Yöntemlerin sırası her grupta değiştirildi. Ölçüm grubu süresi `perf_counter_ns()` ile alınıp çağrı sayısına bölündü. Tablo, grup başına elde edilen çağrı sürelerinin medyanını gösterir. Görüntü okuma, çizim ve dosyaya yazma ölçümün dışında bırakıldı.
+
+Ölçüm ortamı: Linux, AMD EPYC 9V74 CPU, Python 3.12.16, NumPy 2.3.5, OpenCV 5.1.0 (headless, tek iş parçacığı).
+
+| Girdi | Boyut (yükseklik × genişlik) | Doğrudan (ms/çağrı) | 5×5 Gauss ön filtreli (ms/çağrı) |
+|---|---:|---:|---:|
+| Tek piksellik dama tahtası | 48×48 | 0.00174 | 0.01041 |
+| Özgün prosedürel sahne | 160×256 | 0.00617 | 0.04493 |
+
+Her iki yöntemin de piksel seçimi ve çıktı kopyalama adımı vardır. Gauss ön filtreli yöntem bu adımlardan önce 5×5 filtreyi tam görüntüye uyguladığı için bu ölçümde daha uzun sürdü. Süreler kullanılan işlemciye, yazılım ortamına ve görüntü boyutuna bağlıdır.
+
 ---
 
 ### 4. Sınırlamalar
