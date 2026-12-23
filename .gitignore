@@ -1,8 +1,6 @@
 .venv/
 .venv-full/
 __pycache__/
-.pytest_cache/
-audit/
 *.pyc
 *.pyo
 *.tmp
