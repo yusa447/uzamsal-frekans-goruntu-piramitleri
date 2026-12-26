@@ -1,4 +1,4 @@
-# FET311 · Proje 02 — Uzamsal Frekans ve Çok Ölçekli Görüntüler
+# FET311 — Uzamsal Frekans ve Çok Ölçekli Görüntüler
 
 Bu depo, İstanbul Topkapı Üniversitesi Sayısal Görüntü İşleme dersi için hazırlanan **Uzamsal Frekans ve Çok Ölçekli Görüntüler** çalışmasının en sade ve doğrudan çalıştırılabilir hâlini içerir.
 
@@ -42,13 +42,5 @@ py -3.12 -m venv .venv-full
 
 Her iki alt örnekleme yöntemi de aynı `(satır, sütun)` başlangıcından iki eksende ikişer ilerler. İkinci yöntem seçimden önce tam görüntüye 5×5 Gauss filtresi uygular. Boyut sırası `yükseklik × genişlik`tir.
 
-## 5 Dakikalık Sunum Akışı
 
-| Süre | Slayt / Çıktı | Ana Nokta |
-|---|---|---|
-| 0:00 – 0:20 | Kapak (`sunum/FET311_Proje02_Sunum.pptx`) | Ders, proje ve ekip tanıtımı. |
-| 0:20 – 1:05 | Küçültmeden önce filtreleme | Araştırma sorusu, hipotez ve iki yöntemin farkı (`source[row::2, col::2]` vs `5×5 Gauss`). |
-| 1:05 – 1:55 | `outputs/comparison.png` (üst bölüm) | 48×48 dama tahtasında doğrudan ortalamalar `0, 255, 255, 0` (aralık `255,0`); Gauss sonrası tümü `127,5` (aralık `0,0`). |
-| 1:55 – 2:45 | `outputs/pyramids.png` | 63×65 desende 5 seviyeli Gauss/Laplasyen piramitleri; yalnızca `G1` büyütülürse `MAE = 37,27`, tüm katmanlarla `MAE ≈ 4,04 × 10⁻⁷`. |
-| 2:45 – 3:20 | `outputs/photo_comparison.png` & `rapor.md` | `"FET 311"` kontrastı `255 → 180,78`; 160×256 sahnede Linux medyan süresi filtresiz `0,00617 ms`, Gauss `0,04493 ms`. |
-| 3:20 – 5:00 | Canlı demo ve kapanış | `.\.venv\Scripts\python.exe demo.py --output .\sunum_cikti` ve yedek `outputs/comparison.png`. |
+gauss filtresi , gauss pramidi ve laplase pramidinin kod üzerinde nasıl çalıştığını filtreleme sonuçlarına göre geri döndürme işlemlerinin nasıl olabileceği ortlama karesel hatalar hakkında yaptığımız bir okul projesidir bana görüntü işleme projelerindeki filtrelerin nasıl işlediğini gösteren güzel bir çalışma oldu.
