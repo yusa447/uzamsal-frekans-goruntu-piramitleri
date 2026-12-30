@@ -5,6 +5,11 @@ __pycache__/
 *.pyo
 *.tmp
 ~$*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.pytest_cache/
 sunum_cikti/
 x_sonuclari/
 deneme_cikti/
